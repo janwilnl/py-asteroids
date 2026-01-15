@@ -1,0 +1,1 @@
+Tutorial astroid project from the course i followed in Boot.Dev
